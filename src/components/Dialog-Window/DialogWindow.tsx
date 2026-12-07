@@ -19,7 +19,8 @@ type DialogWindowProps = {
 };
 
 export const DialogWindow: FC<DialogWindowProps> = React.forwardRef<HTMLDivElement, DialogWindowProps>((
-  { item }, forwardedRef
+  { item },
+  forwardedRef
 ) => {
   const { t } = useTranslation();
   const smallScreen = useMedia('(max-width: 768px)');
