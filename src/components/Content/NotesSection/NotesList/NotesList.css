@@ -20,6 +20,12 @@
   display: flex;
   flex-direction: row;
   gap: 1rem;
+
+  .h5p-topic-map-icon-circle {
+    --circle-background-color: var(--theme-color-5);
+    --circle-border-color: transparent;
+    --circle-color: var(--theme-color-1);
+  }
 }
 
 .h5p-topic-map-notes-list-element-header {
